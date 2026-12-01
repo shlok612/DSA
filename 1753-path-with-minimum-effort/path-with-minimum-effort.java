@@ -29,7 +29,7 @@ class Solution {
             int r = x.row;
             int c = x.col;
             int dis=x.dist;
-
+            if (dis > dist[r][c]) continue;
             for (int i = 0; i < 4; i++) {
                 int nrow = r + delrow[i];
                 int ncol = c + delcol[i];
